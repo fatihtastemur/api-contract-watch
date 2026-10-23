@@ -6,3 +6,5 @@ obj/
 .env
 .DS_Store
 hook-dispatch
+
+.idea/
